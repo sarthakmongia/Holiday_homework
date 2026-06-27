@@ -124,7 +124,7 @@ for j in a:
 print(b)
 '''
 #Q9
-#'''
+'''
 
 a={}
 n= int(input("Enter the number of employees you want to add: "))
@@ -136,3 +136,4 @@ for i in range(0,n,1):
 
 b= dict(sorted(a.items()))
 print(b)
+'''
